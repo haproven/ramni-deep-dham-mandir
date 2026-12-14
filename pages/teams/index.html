@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- ================= BASIC ================= -->
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>
+        Temple Team | Ramni Deep Dham  Mandir
+    </title>
+
+    <meta name="description"
+        content="Meet the people associated with Ramni Deep Dham  Mandir, including Maharaj Ji, Chhota Maharaj Ji and the team behind the temple's digital platform.">
+
+    <meta name="robots" content="index, follow">
+
+
+    <!-- ================= CANONICAL ================= -->
+
+    <link rel="canonical" href="https://ramnideepdham.netlify.app/pages/teams/">
+
+
+    <!-- ================= PWA ================= -->
+
+    <link rel="manifest" href="/manifest.json">
+
+    <meta name="theme-color" content="#d97706">
+
+    <!-- ================= ICON ================= -->
+    <link rel="icon" type="image/png" href="/assets/img/-mandir-icon.png">
+
+    <link rel="apple-touch-icon" href="/assets/img/-mandir-icon.png">
+    <!-- ================= FONT AWESOME ================= -->
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+
+    <!-- ================= GLOBAL CSS ================= -->
+
+    <link rel="stylesheet" href="/assets/css/global.css">
+
+</head>
+
+
+
+
+<body data-page="teams">
+
+
+    <header>
+        <div class="header">
+
+
+            <a href="/" class="header-brand" id="heroOpenBtn">
+
+                <img class="header-logo" id="headerLogo" src="/assets/img/logo.png" alt="Ramni Deep Dham">
+
+                <span class="header-name" id="headerName">
+                    Ramni Deep Dham
+                </span>
+
+            </a>
+
+
+
+
+            <div class="header-actions">
+
+                <button class="header-notification" type="button" aria-label="Notifications">
+                    <i class="fa-regular fa-bell"></i>
+                    <span class="notification-dot"></span>
+                </button>
+
+                <a href="#" class="whatsapp-join" id="whatsappJoin" target="_blank" rel="noopener noreferrer">
+
+                    <i class="fa-brands fa-whatsapp"></i>
+
+                    <span>Join</span>
+
+                </a>
+
+            </div>
+
+        </div>
+    </header>
+
+
+
+
+    <div class="info-box">
+
+        <div class="info-item">
+            <span>
+                <i class="fa-solid fa-bell"></i>
+                <strong>Notifications</strong>
+            </span>
+        </div>
+
+
+        <div class="liv-Notifications" id="notificationsList">
+
+            <!-- Notifications will load here -->
+
+        </div>
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+    <main id="page-content">
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <section class="teams-header">
+
+            <div class="team-box">
+
+                <span class="page-label">
+                    Our Team
+                </span>
+
+                <h1>
+                    Meet Our Team
+                </h1>
+
+                <p>
+                    Meet the people who work together to build,
+                    manage, and grow our community.
+                </p>
+
+        </section>
+
+
+        <!-- =========================================
+         TOOLBAR
+    ========================================= -->
+
+        <section class="teams-toolbar">
+
+            <div class="teams-search">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input type="search" id="teamSearch" placeholder="Search team member..." autocomplete="off">
+
+                <button type="button" id="clearTeamSearch" aria-label="Clear search">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+
+            </div>
+
+
+            <div class="teams-count">
+
+                <strong id="totalTeamItems">
+                    0
+                </strong>
+
+                <span>
+                    Members
+                </span>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================================
+         TEAM GRID
+    ========================================= -->
+
+        <section class="teams-grid" id="teamsGrid"></section>
+
+
+        <!-- =========================================
+         EMPTY
+    ========================================= -->
+
+        <section class="teams-empty" id="teamsEmpty" hidden>
+
+            <i class="fa-solid fa-users"></i>
+
+            <h2>
+                No team members found
+            </h2>
+
+            <p>
+                Try searching with another name or role.
+            </p>
+
+        </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </main>
+
+
+
+
+
+
+
+
+    <footer>
+        <nav class="bottom-nav">
+
+            <a href="/" class="nav-item active">
+                <i class="fa-solid fa-house-circle-check"></i>
+                <span>Home</span>
+            </a>
+
+            <a href="/pages/search/" class="nav-item">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <span>Search</span>
+            </a>
+
+            <a href="/pages/gallery/" class="nav-item">
+                <i class="fa-regular fa-images"></i>
+                <span>Gallery</span>
+            </a>
+
+            <a href="/pages/teams/" class="nav-item">
+                <i class="fa-solid fa-users"></i>
+                <span>Teams</span>
+            </a>
+
+            <a href="/pages/temple/" class="nav-item">
+                <i class="fa-solid fa-gopuram"></i>
+                <span>Temple</span>
+            </a>
+
+        </nav>
+    </footer>
+
+
+    <script src="/assets/api/notifications.js"></script>
+
+    <script src="/assets/api/teams.js"></script>
+    <script src="/assets/js/script.js"></script>
+
+    <script src="/service.js"></script>
+
+    <script src="/script.js"></script>
+</body>
+
+
+
+
+</html>

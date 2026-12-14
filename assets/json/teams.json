@@ -1,0 +1,26 @@
+[
+    {
+        "id": "team-001",
+        "name": "Maharaj Ji",
+        "role": "Spiritual Guide",
+        "image": "/assets/img/teams/mahraji.png",
+        "description": "Guides devotees through spiritual teachings, pravachan and religious activities at Ramni Deep Dham.",
+        "profile": "#"
+    },
+    {
+        "id": "team-001",
+        "name": "Chhota Maharaj Ji",
+        "role": "Spiritual Guide",
+        "image": "/assets/img/teams/chhota-mahraji.png",
+        "description": "Associated with Ramni Deep Dham and participates in spiritual and religious activities.",
+        "profile": "#"
+    },
+    {
+        "id": "team-003",
+        "name": "Susheel Kumar",
+        "role": "Founder & Developer",
+        "image": "https://haproid.netlify.app/Assets/IMG/user/pro-susheel-01/susheel.webp",
+        "description": "Designed and developed the Ramni Deep Dham digital platform and works on technology, web development and community projects.",
+        "profile": "/profile/susheel"
+    }
+]

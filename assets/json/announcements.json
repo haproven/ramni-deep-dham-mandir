@@ -1,0 +1,47 @@
+[
+  {
+    "id": "announcement-001",
+    "title": "Pehla Jag Aur 58 Pandal",
+    "date": "2016-02-22",
+    "displayDate": "2016",
+    "type": "Event",
+    "icon": "fa-solid fa-star",
+    "description": "Ramni Deep Dham mein pehla Jag bahut hi bhavya aur sundar roop se aayojit kiya gaya tha. Is avsar par kul 58 Pandal banaye gaye the, jisme dharmik karyakram, puja aur bhakti se juda vishesh vatavaran raha."
+  },
+  {
+    "id": "announcement-002",
+    "title": "Ramni Deep Dham  Mandir",
+    "date": "2016",
+    "displayDate": "2016",
+    "type": "Temple",
+    "icon": "fa-solid fa-place-of-worship",
+    "description": "Ramni Deep Dham  Mandir ka nirman 2016 mein hua. Yah mandir Vishnupur, Sitamarhi, Bihar mein sthit hai aur Bhagwan Shri Ram evam Mata Sita ko samarpit hai. Yah mandir aas-paas ke kshetra ke logon ke liye ek pavitra dharmik aur sanskritik sthal hai."
+  },
+  {
+    "id": "announcement-003",
+    "title": " Mandir Ka Nirman",
+    "date": "2016",
+    "displayDate": "2016",
+    "type": "Temple",
+    "icon": "fa-solid fa-building",
+    "description": "Ramni Deep Dham  Mandir ka nirman 2016 mein hua. Yah mandir Lord Rama aur Mata Sita ko samarpit hai aur Vishnupur, Sitamarhi, Bihar mein sthit hai."
+  },
+  {
+    "id": "announcement-004",
+    "title": "108 Jag Ka Aayojan",
+    "date": "2022-04-15",
+    "displayDate": "April 2022",
+    "type": "Event",
+    "icon": "fa-solid fa-fire",
+    "description": "April 2022 mein Ramni Deep Dham  Mandir mein 108 Jag ka pavitra aayojan kiya gaya. Is avsar par dharmik karyakram, puja, pravachan aur bhakton ki upasthiti rahi."
+  },
+  {
+    "id": "announcement-005",
+    "title": "Tulsi Puja",
+    "date": "2025-11-02",
+    "displayDate": "November 2025",
+    "type": "Puja",
+    "icon": "fa-solid fa-leaf",
+    "description": "November 2025 mein Ramni Deep Dham  Mandir mein Tulsi Puja ka pavitra aayojan kiya gaya. Is avsar par puja, bhajan aur dharmik karyakramon mein shraddhaluon ne bhag liya."
+  }
+]

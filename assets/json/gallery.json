@@ -1,0 +1,144 @@
+[
+  {
+    "id": "gallery-001",
+    "title": "Temple Main Entrance",
+    "description": "Ramni Deep Dham  Mandir ke main entrance ki sundar tasveer.",
+    "image": "/assets/img/gallery/temple.png",
+    "date": "2026-05-01",
+    "category": "Temple"
+  },
+  {
+    "id": "gallery-002",
+    "title": "Temple Construction",
+    "description": "April 2020 mein Ramni Deep Dham  Mandir ke 108 निर्माण कार्य ke dauran ki purani tasveer.",
+    "image": "/assets/img/gallery/1.png",
+    "date": "2020-04-01",
+    "category": "Construction"
+  },
+  {
+    "id": "gallery-003",
+    "title": "Peepal Tree & Gau Mata",
+    "description": "November 2023 mein Ramni Deep Dham  Mandir ke bahar Peepal ke ped ke paas Gau Mata ki sundar tasveer.",
+    "image": "/assets/img/gallery/3.png",
+    "date": "2023-11",
+    "displayDate": "November 2023",
+    "category": "Temple"
+  },
+  {
+    "id": "gallery-004",
+    "title": "108 Jag Pandal",
+    "description": "2022 ke Jag ke dauran 108 Pandal ke center mein Baba, Lord Rama, Mata Sita aur Lord Hanuman ki pavitra pratimaon ka sundar darshan.",
+    "image": "/assets/img/gallery/4.png",
+    "date": "2022",
+    "displayDate": "2022",
+    "category": "Jag"
+  },
+  {
+    "id": "gallery-005",
+    "title": "Temple Full View",
+    "description": "November 2023 mein Ramni Deep Dham  Mandir ke bahar se li gayi mandir ki poori tasveer.",
+    "image": "/assets/img/gallery/5.png",
+    "date": "2023-11",
+    "displayDate": "November 2023",
+    "category": "Temple"
+  },
+  {
+    "id": "gallery-006",
+    "title": "Baba Ji Pravachan",
+    "description": "March 2018 mein Ramni Deep Dham  Mandir mein Baba Ji ke pravachan ke dauran ki pavitra tasveer.",
+    "image": "/assets/img/gallery/6.png",
+    "date": "2018-03",
+    "displayDate": "March 2018",
+    "category": "Pravachan"
+  },
+  {
+    "id": "gallery-007",
+    "title": "Team Visit",
+    "description": "July 2020 mein Ramni Deep Dham  Mandir ke saamne team ke saath li gayi yaadgaar tasveer.",
+    "image": "/assets/img/gallery/7.png",
+    "date": "2020-07",
+    "displayDate": "July 2020",
+    "category": "Visit"
+  },
+  {
+    "id": "gallery-008",
+    "title": "Maharaj Ji with Jitendra Pandit",
+    "description": "April 2020 mein Jag ke dauran Walhi ke Maharaj Ji ke saath Jitendra Pandit ki yaadgaar tasveer. Maharaj Ji ne Ramni Deep Dham  Mandir ke liye mahatvapurn yogdan diya.",
+    "image": "/assets/img/gallery/8.png",
+    "date": "2020-04",
+    "displayDate": "April 2020",
+    "category": "Jag"
+  },
+  {
+    "id": "gallery-009",
+    "title": "Night Temple Visit",
+    "description": "March 2020 mein Ramni Deep Dham  Mandir mein aadhi raat ke samay Gula aane ke dauran li gayi yaadgaar tasveer.",
+    "image": "/assets/img/gallery/9.png",
+    "date": "2020-03",
+    "displayDate": "March 2020",
+    "category": "Visit"
+  },
+  {
+    "id": "gallery-010",
+    "title": "Lakshman Dwar",
+    "description": "April 2020 mein 108 Jag Pandal ke nirman ke dauran Lakshman Dwar ki tasveer. Pandal mein kul chaar dwar the — Ram Dwar, Lakshman Dwar, Bharat Dwar aur Shatrughna Dwar.",
+    "image": "/assets/img/gallery/10.png",
+    "date": "2020-04",
+    "displayDate": "April 2020",
+    "category": "Construction"
+  },
+  {
+    "id": "gallery-011",
+    "title": "Maharaj Ji",
+    "description": "2022 mein Ramni Deep Dham ke mukhya Maharaj Ji ki yaadgaar tasveer.",
+    "image": "/assets/img/gallery/11.png",
+    "date": "2022",
+    "displayDate": "2022",
+    "category": "Jag"
+  },
+  {
+    "id": "gallery-012",
+    "title": "Temple Night View",
+    "description": "2022 mein Jag ke dauran raat ke samay Ramni Deep Dham  Mandir ki sundar roshni aur pavitra vatavaran ki tasveer.",
+    "image": "/assets/img/gallery/12.png",
+    "date": "2022",
+    "displayDate": "2022",
+    "category": "Temple"
+  },
+  {
+    "id": "gallery-013",
+    "title": "Tulsi Puja",
+    "description": "November 2025 mein Ramni Deep Dham  Mandir mein Tulsi Puja ke dauran li gayi pavitra tasveer.",
+    "image": "/assets/img/gallery/13.png",
+    "date": "2025-11",
+    "displayDate": "November 2025",
+    "category": "Puja"
+  },
+  {
+    "id": "gallery-014",
+    "title": "Tulsi Puja Bhajan",
+    "description": "November 2025 mein Tulsi Puja ke avsar par mahilaon dwara bhajan geet gaate aur paramparik nritya karte hue li gayi sundar tasveer.",
+    "image": "/assets/img/gallery/14.png",
+    "date": "2025-11",
+    "displayDate": "November 2025",
+    "category": "Puja"
+  },
+  {
+    "id": "gallery-015",
+    "title": "Chhota Maharaj Ji",
+    "description": "July 2024 mein Chhota Maharaj Ji ki sari ke saath li gayi yaadgaar tasveer.",
+    "image": "/assets/img/gallery/15.png",
+    "date": "2024-07",
+    "displayDate": "July 2024",
+    "category": "Temple"
+  },
+  {
+    "id": "gallery-016",
+    "title": "Maharaj Ji Pravachan",
+    "description": "12 February 2026 ko Ramni Deep Dham  Mandir mein Maharaj Ji pravachan kar rahe the. Is pavitra pravachan ko sunne ke liye badi sankhya mein shraddhalu upasthit hue.",
+    "image": "/assets/img/gallery/16.png",
+    "date": "2026-02-12",
+    "displayDate": "12 February 2026",
+    "category": "Pravachan"
+  }
+]

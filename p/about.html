@@ -1,0 +1,1185 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Basic SEO -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>About Ramni Deep Dham Ram-Janki Mandir</title>
+
+    <meta name="description"
+        content="Explore Ramni Deep Dham Ram-Janki Mandir in Vishnupur, Sitamarhi, Bihar. Learn about the temple, darshan timings, puja, aarti, and its connection with the Vishnupur SMR community portal. Digital community initiative by Codersusheel.">
+
+    <meta name="keywords"
+        content="Ramni Deep Dham, Ram-Janki Mandir, Vishnupur, Vishnupur SMR, Sitamarhi Bihar, Ram Janki Temple, Codersusheel">
+
+    <meta name="author" content="Codersusheel">
+    <meta name="robots" content="index, follow">
+
+
+        <!-- ================= ICON ================= -->
+    <link rel="icon" type="image/png" href="/assets/img/ram-janki-mandir-icon.png">
+
+    <link rel="apple-touch-icon" href="/assets/img/ram-janki-mandir-icon.png">
+
+    <!-- Canonical -->
+    <link rel="canonical"
+        href="https://ramnideepdham.netlify.app/p/about">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title"
+        content="Ramni Deep Dham Ram-Janki Mandir | Codersusheel">
+    <meta property="og:description"
+        content="Temple information, darshan timings, puja, aarti and the nearby Vishnupur SMR community portal in Vishnupur, Sitamarhi, Bihar.">
+    <meta property="og:url"
+        content="https://ramnideepdham.netlify.app/p/about">
+    <meta name="twitter:card" content="summary">
+
+    <!-- PWA -->
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#d97706">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Global CSS -->
+    <link rel="stylesheet" href="/assets/css/global.css">
+
+    <style>
+        /* HEADER */
+
+        .ramni-temple-header {
+            width: 100%;
+            height: 64px;
+            background: #ffffff;
+            border-bottom: 1px solid #eee5dc;
+            position: relative;
+            z-index: 100;
+        }
+
+        .ramni-temple-header-inner {
+            width: 100%;
+            max-width: 1100px;
+            height: 100%;
+            margin: 0 auto;
+            padding: 0 18px;
+            box-sizing: border-box;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        /* BACK BUTTON */
+
+        .ramni-temple-back,
+        .ramni-temple-header-space {
+            width: 40px;
+            height: 40px;
+            flex-shrink: 0;
+        }
+
+        .ramni-temple-back {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #4a382d;
+            text-decoration: none;
+            border-radius: 50%;
+            transition: background .2s ease, transform .2s ease;
+        }
+
+        .ramni-temple-back:hover {
+            background: #fff5e8;
+        }
+
+        .ramni-temple-back:active {
+            transform: scale(.92);
+        }
+
+        .ramni-temple-back i {
+            font-size: 17px;
+        }
+
+        /* HEADER TITLE */
+
+        .ramni-temple-heading {
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            white-space: nowrap;
+            color: #3f2a1d;
+        }
+
+        .ramni-temple-heading i {
+            color: #b45309;
+            font-size: 16px;
+        }
+
+        .ramni-temple-heading span {
+            font-size: 16px;
+            font-weight: 700;
+        }
+
+        /* PAGE */
+
+        .ramni-temple-page {
+            width: 100%;
+            background: #fffaf0;
+        }
+
+        /* INTRO */
+
+        .ramni-temple-intro {
+            width: 100%;
+            padding: 70px 20px 55px;
+            box-sizing: border-box;
+            text-align: center;
+        }
+
+        .ramni-temple-intro-wrap {
+            width: 100%;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .ramni-temple-label {
+            display: inline-block;
+            margin-bottom: 15px;
+            padding: 7px 13px;
+            border-radius: 30px;
+            background: #fff1dc;
+            color: #a65308;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .ramni-temple-title {
+            margin: 0 0 23px;
+            color: #3f2a1d;
+            font-size: 40px;
+            line-height: 1.2;
+            font-weight: 750;
+        }
+
+        .ramni-temple-title span {
+            display: block;
+        }
+
+        .ramni-temple-description {
+            max-width: 720px;
+            margin: 0 auto;
+            color: #665548;
+            font-size: 17px;
+            line-height: 1.75;
+        }
+
+        .ramni-temple-description a {
+            color: #a65308;
+            font-weight: 700;
+            text-decoration: underline;
+            text-underline-offset: 3px;
+        }
+
+        /* SECTION LAYOUT */
+
+        .ramni-temple-info,
+        .ramni-temple-story,
+        .ramni-temple-puja,
+        .ramni-temple-parvachan,
+        .ramni-temple-quick {
+            width: 100%;
+            max-width: 1050px;
+            margin: 0 auto;
+            padding: 50px 20px;
+            box-sizing: border-box;
+        }
+
+        .ramni-temple-section-head {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            margin-bottom: 25px;
+        }
+
+        .ramni-temple-section-head > span {
+            color: #b45309;
+            font-size: 12px;
+            font-weight: 800;
+        }
+
+        .ramni-temple-section-head small {
+            display: block;
+            margin-bottom: 3px;
+            color: #a65308;
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .ramni-temple-section-head h2 {
+            margin: 0;
+            color: #3f2a1d;
+            font-size: 25px;
+            line-height: 1.3;
+        }
+
+        /* TEMPLE INFORMATION */
+
+        .ramni-temple-info-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+        }
+
+        .ramni-temple-info-card {
+            display: flex;
+            align-items: center;
+            gap: 13px;
+            padding: 17px;
+            box-sizing: border-box;
+            background: #ffffff;
+            border: 1px solid #eee4d8;
+            border-radius: 13px;
+            transition: transform .2s ease, box-shadow .2s ease;
+        }
+
+        .ramni-temple-info-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 7px 20px rgba(80, 50, 20, .06);
+        }
+
+        .ramni-temple-info-card > i {
+            width: 36px;
+            height: 36px;
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 10px;
+            background: #fff1dc;
+            color: #b45309;
+            font-size: 14px;
+        }
+
+        .ramni-temple-info-card small {
+            display: block;
+            margin-bottom: 4px;
+            color: #907d70;
+            font-size: 9px;
+            font-weight: 700;
+            letter-spacing: .8px;
+        }
+
+        .ramni-temple-info-card strong {
+            display: block;
+            color: #49382e;
+            font-size: 14px;
+        }
+
+        /* TEMPLE STORY */
+
+        .ramni-temple-story-box {
+            max-width: 850px;
+            padding: 25px;
+            box-sizing: border-box;
+            background: #ffffff;
+            border: 1px solid #eee4d8;
+            border-radius: 16px;
+        }
+
+        .ramni-temple-story-box p {
+            margin: 0 0 15px;
+            color: #665548;
+            font-size: 15px;
+            line-height: 1.75;
+        }
+
+        .ramni-temple-story-box p:last-child {
+            margin-bottom: 0;
+        }
+
+        .ramni-temple-story-box a {
+            color: #a65308;
+            font-weight: 700;
+            text-decoration: underline;
+            text-underline-offset: 3px;
+        }
+
+        /* DARSHAN TIMINGS */
+
+        .ramni-temple-timing-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 14px;
+        }
+
+        .ramni-temple-time-card {
+            padding: 23px 18px;
+            box-sizing: border-box;
+            text-align: center;
+            background: #ffffff;
+            border: 1px solid #eee4d8;
+            border-radius: 15px;
+        }
+
+        .ramni-temple-time-icon {
+            width: 42px;
+            height: 42px;
+            margin: 0 auto 13px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            background: #fff1dc;
+            color: #b45309;
+        }
+
+        .ramni-temple-time-card small {
+            display: block;
+            margin-bottom: 7px;
+            color: #766456;
+            font-size: 12px;
+        }
+
+        .ramni-temple-time-card strong {
+            color: #3f2a1d;
+            font-size: 16px;
+        }
+
+        /* PARVACHAN */
+
+        .ramni-temple-parvachan-box {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 14px;
+        }
+
+        .ramni-temple-parvachan-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 20px;
+            box-sizing: border-box;
+            background: #ffffff;
+            border: 1px solid #eee4d8;
+            border-radius: 15px;
+        }
+
+        .ramni-temple-parvachan-icon {
+            width: 44px;
+            height: 44px;
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            background: #fff1dc;
+            color: #b45309;
+        }
+
+        .ramni-temple-parvachan-item small {
+            display: block;
+            margin-bottom: 4px;
+            color: #a65308;
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .ramni-temple-parvachan-item strong {
+            display: block;
+            color: #3f2a1d;
+            font-size: 16px;
+        }
+
+        .ramni-temple-parvachan-item span {
+            display: block;
+            margin-top: 4px;
+            color: #766456;
+            font-size: 12px;
+        }
+
+        /* QUICK DETAILS */
+
+        .ramni-temple-quick-list {
+            overflow: hidden;
+            background: #ffffff;
+            border: 1px solid #eee4d8;
+            border-radius: 15px;
+        }
+
+        .ramni-temple-quick-list > div {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+            padding: 17px 20px;
+            border-bottom: 1px solid #f0e7dd;
+        }
+
+        .ramni-temple-quick-list > div:last-child {
+            border-bottom: 0;
+        }
+
+        .ramni-temple-quick-list span {
+            color: #a65308;
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .ramni-temple-quick-list strong {
+            color: #554238;
+            font-size: 14px;
+            text-align: right;
+        }
+
+        /* VISHNUPUR SMR RELATED WEBSITE */
+
+        .ramni-temple-related {
+            width: 100%;
+            max-width: 1050px;
+            margin: 0 auto;
+            padding: 0 20px 50px;
+            box-sizing: border-box;
+        }
+
+        .ramni-temple-related-card {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 24px;
+            padding: 26px;
+            background: #ffffff;
+            border: 1px solid #eee4d8;
+            border-radius: 16px;
+        }
+
+        .ramni-temple-related-copy {
+            min-width: 0;
+        }
+
+        .ramni-temple-related-label {
+            display: inline-block;
+            margin-bottom: 9px;
+            color: #a65308;
+            font-size: 10px;
+            font-weight: 800;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .ramni-temple-related-card h2 {
+            margin: 0 0 9px;
+            color: #3f2a1d;
+            font-size: 23px;
+            line-height: 1.35;
+        }
+
+        .ramni-temple-related-card p {
+            max-width: 680px;
+            margin: 0;
+            color: #665548;
+            font-size: 14px;
+            line-height: 1.75;
+        }
+
+        .ramni-temple-related-btn {
+            flex-shrink: 0;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 9px;
+            padding: 13px 17px;
+            border-radius: 10px;
+            background: #3f2a1d;
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 700;
+            transition: background .2s ease, transform .2s ease;
+        }
+
+        .ramni-temple-related-btn:hover {
+            background: #8b4513;
+            transform: translateY(-1px);
+        }
+
+        .ramni-temple-related-btn:focus-visible {
+            outline: 3px solid #d97706;
+            outline-offset: 3px;
+        }
+
+        /* LOCATION */
+
+        .ramni-temple-location {
+            width: 100%;
+            max-width: 1050px;
+            margin: 10px auto 0;
+            padding: 0 20px 55px;
+            box-sizing: border-box;
+        }
+
+        .ramni-temple-location-content {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 25px;
+            padding: 28px;
+            box-sizing: border-box;
+            background: #3f2a1d;
+            border-radius: 17px;
+        }
+
+        .ramni-temple-location-content small {
+            color: #e8b980;
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .ramni-temple-location-content h2 {
+            margin: 7px 0;
+            color: #ffffff;
+            font-size: 23px;
+        }
+
+        .ramni-temple-location-content p {
+            margin: 0;
+            color: #d9cdc3;
+            font-size: 14px;
+            line-height: 1.7;
+        }
+
+        .ramni-temple-location-btn {
+            min-width: 145px;
+            flex-shrink: 0;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 12px 17px;
+            box-sizing: border-box;
+            border-radius: 10px;
+            background: #ffffff;
+            color: #3f2a1d;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 700;
+            transition: transform .2s ease, background .2s ease;
+        }
+
+        .ramni-temple-location-btn:hover {
+            background: #fff5e8;
+        }
+
+        .ramni-temple-location-btn:active {
+            transform: scale(.97);
+        }
+
+        /* DIGITAL CREDIT */
+
+        .ramni-temple-credit {
+            padding: 35px 20px 80px;
+            text-align: center;
+            border-top: 1px solid #eee4d8;
+        }
+
+        .ramni-temple-credit p {
+            margin: 0 0 7px;
+            color: #8a796c;
+            font-size: 12px;
+        }
+
+        .ramni-temple-credit strong {
+            display: block;
+            color: #49382e;
+            font-size: 14px;
+        }
+
+        .ramni-temple-credit strong a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .ramni-temple-credit strong a:hover {
+            color: #a65308;
+        }
+
+        .ramni-temple-credit span {
+            display: block;
+            margin-top: 3px;
+            color: #a65308;
+            font-size: 12px;
+        }
+
+        .ramni-temple-credit small {
+            display: block;
+            margin-top: 10px;
+            color: #a19389;
+            font-size: 10px;
+            line-height: 1.7;
+        }
+
+        /* MOBILE */
+
+        @media (max-width: 700px) {
+            .ramni-temple-header {
+                height: 60px;
+            }
+
+            .ramni-temple-header-inner {
+                padding: 0 14px;
+            }
+
+            .ramni-temple-back,
+            .ramni-temple-header-space {
+                width: 38px;
+                height: 38px;
+            }
+
+            .ramni-temple-heading {
+                gap: 7px;
+            }
+
+            .ramni-temple-heading i {
+                font-size: 15px;
+            }
+
+            .ramni-temple-heading span {
+                font-size: 15px;
+            }
+
+            .ramni-temple-intro {
+                padding: 50px 18px 35px;
+            }
+
+            .ramni-temple-title {
+                font-size: 29px;
+            }
+
+            .ramni-temple-description {
+                font-size: 15px;
+                line-height: 1.7;
+            }
+
+            .ramni-temple-info,
+            .ramni-temple-story,
+            .ramni-temple-puja,
+            .ramni-temple-parvachan,
+            .ramni-temple-quick {
+                padding: 38px 18px;
+            }
+
+            .ramni-temple-info-grid,
+            .ramni-temple-timing-grid,
+            .ramni-temple-parvachan-box {
+                grid-template-columns: 1fr;
+            }
+
+            .ramni-temple-section-head h2 {
+                font-size: 22px;
+            }
+
+            .ramni-temple-story-box {
+                padding: 20px;
+            }
+
+            .ramni-temple-quick-list > div {
+                align-items: flex-start;
+                flex-direction: column;
+                gap: 5px;
+            }
+
+            .ramni-temple-quick-list strong {
+                text-align: left;
+            }
+
+            .ramni-temple-related {
+                padding: 0 18px 40px;
+            }
+
+            .ramni-temple-related-card {
+                display: block;
+                padding: 22px 20px;
+            }
+
+            .ramni-temple-related-card h2 {
+                font-size: 21px;
+            }
+
+            .ramni-temple-related-btn {
+                width: 100%;
+                margin-top: 18px;
+                box-sizing: border-box;
+            }
+
+            .ramni-temple-location {
+                padding: 0 18px 45px;
+            }
+
+            .ramni-temple-location-content {
+                display: block;
+                padding: 24px 20px;
+            }
+
+            .ramni-temple-location-btn {
+                width: 100%;
+                margin-top: 18px;
+            }
+        }
+
+        /* SMALL MOBILE */
+
+        @media (max-width: 380px) {
+            .ramni-temple-title {
+                font-size: 26px;
+            }
+
+            .ramni-temple-heading span {
+                font-size: 14px;
+            }
+
+            .ramni-temple-related-card h2 {
+                font-size: 19px;
+            }
+        }
+    </style>
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Place",
+        "name": "Ramni Deep Dham Ram-Janki Mandir",
+        "description": "A Hindu temple dedicated to Lord Rama and Mata Sita near Vishnupur, Sitamarhi, Bihar.",
+        "url": "https://ramnideepdham.netlify.app/p/about",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Vishnupur",
+            "addressDistrict": "Sitamarhi",
+            "addressRegion": "Bihar",
+            "postalCode": "843324",
+            "addressCountry": "IN"
+        },
+        "sameAs": [
+            "https://vishnupursmr.netlify.app/"
+        ]
+    }
+    </script>
+</head>
+
+<body data-page="temple">
+
+    <!-- HEADER -->
+
+    <header class="ramni-temple-header">
+        <div class="ramni-temple-header-inner">
+
+            <a href="/" class="ramni-temple-back" aria-label="Go back">
+                <i class="fa-solid fa-arrow-left"></i>
+            </a>
+
+            <div class="ramni-temple-heading">
+                <i class="fa-solid fa-place-of-worship"></i>
+                <span>About Temple</span>
+            </div>
+
+            <div class="ramni-temple-header-space"></div>
+
+        </div>
+    </header>
+
+    <!-- MAIN -->
+
+    <main class="ramni-temple-page">
+
+        <!-- INTRO -->
+
+        <section class="ramni-temple-intro">
+            <div class="ramni-temple-intro-wrap">
+
+                <span class="ramni-temple-label">
+                    About Temple
+                </span>
+
+                <h1 class="ramni-temple-title">
+                    Ramni Deep Dham
+                    <span>Ram-Janki Mandir</span>
+                </h1>
+
+                <p class="ramni-temple-description">
+                    Ramni Deep Dham Ram-Janki Mandir is a Hindu temple
+                    dedicated to Lord Rama and Mata Sita. It is located
+                    in the Sitamarhi district of Bihar and is an important
+                    religious and cultural place for the surrounding
+                    villages and local community. Explore the related
+                    <a href="https://vishnupursmr.netlify.app/"
+                       target="_blank"
+                       rel="noopener noreferrer">Vishnupur SMR village portal</a>
+                    for local culture and community information.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- TEMPLE INFORMATION -->
+
+        <section class="ramni-temple-info">
+
+            <div class="ramni-temple-section-head">
+                <span>01</span>
+                <div>
+                    <small>INFORMATION</small>
+                    <h2>Temple Information</h2>
+                </div>
+            </div>
+
+            <div class="ramni-temple-info-grid">
+
+                <div class="ramni-temple-info-card">
+                    <i class="fa-solid fa-earth-asia"></i>
+                    <div>
+                        <small>COUNTRY</small>
+                        <strong>India</strong>
+                    </div>
+                </div>
+
+                <div class="ramni-temple-info-card">
+                    <i class="fa-solid fa-map"></i>
+                    <div>
+                        <small>STATE</small>
+                        <strong>Bihar</strong>
+                    </div>
+                </div>
+
+                <div class="ramni-temple-info-card">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <div>
+                        <small>DISTRICT</small>
+                        <strong>Sitamarhi</strong>
+                    </div>
+                </div>
+
+                <div class="ramni-temple-info-card">
+                    <i class="fa-solid fa-map-pin"></i>
+                    <div>
+                        <small>PIN CODE</small>
+                        <strong>843324</strong>
+                    </div>
+                </div>
+
+                <div class="ramni-temple-info-card">
+                    <i class="fa-solid fa-place-of-worship"></i>
+                    <div>
+                        <small>DEITIES</small>
+                        <strong>Lord Rama &amp; Mata Sita</strong>
+                    </div>
+                </div>
+
+                <div class="ramni-temple-info-card">
+                    <i class="fa-solid fa-calendar-days"></i>
+                    <div>
+                        <small>ESTABLISHED</small>
+                        <strong>20 January 2017</strong>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ABOUT TEMPLE -->
+
+        <section class="ramni-temple-story">
+
+            <div class="ramni-temple-section-head">
+                <span>02</span>
+                <div>
+                    <small>ABOUT</small>
+                    <h2>A Place of Faith &amp; Devotion</h2>
+                </div>
+            </div>
+
+            <div class="ramni-temple-story-box">
+
+                <p>
+                    Ramni Deep Dham Ram-Janki Mandir is situated near
+                    Vishnupur in Sitamarhi, Bihar. The temple is connected
+                    with several nearby villages and serves as a place
+                    of worship for the local community. The nearby
+                    <a href="https://vishnupursmr.netlify.app/"
+                       target="_blank"
+                       rel="noopener noreferrer">Vishnupur SMR website</a>
+                    also shares information about Vishnupur village,
+                    its culture, local updates, and community resources.
+                </p>
+
+                <p>
+                    Dedicated to Lord Rama and Mata Sita, the temple
+                    represents faith, devotion, spiritual connection,
+                    and the cultural heritage of the surrounding community.
+                </p>
+
+                <p>
+                    Religious occasions, daily worship, puja, aarti,
+                    parvachan, and community gatherings bring devotees
+                    together at this sacred place.
+                </p>
+
+                <p>
+                    Ramni Deep Dham and Vishnupur SMR are separate digital
+                    platforms connected through their shared local area.
+                    Together, they help visitors discover temple information
+                    and learn more about the wider Vishnupur community.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- PUJA & AARTI -->
+
+        <section class="ramni-temple-puja">
+
+            <div class="ramni-temple-section-head">
+                <span>03</span>
+                <div>
+                    <small>PUJA &amp; AARTI</small>
+                    <h2>Darshan Timings</h2>
+                </div>
+            </div>
+
+            <div class="ramni-temple-timing-grid">
+
+                <div class="ramni-temple-time-card">
+                    <div class="ramni-temple-time-icon">
+                        <i class="fa-solid fa-sun"></i>
+                    </div>
+
+                    <small>Morning Darshan</small>
+                    <strong>05:00 AM – 12:00 PM</strong>
+                </div>
+
+                <div class="ramni-temple-time-card">
+                    <div class="ramni-temple-time-icon">
+                        <i class="fa-solid fa-cloud-sun"></i>
+                    </div>
+
+                    <small>Evening Darshan</small>
+                    <strong>04:00 PM – 09:00 PM</strong>
+                </div>
+
+                <div class="ramni-temple-time-card">
+                    <div class="ramni-temple-time-icon">
+                        <i class="fa-solid fa-diya"></i>
+                    </div>
+
+                    <small>Evening Aarti</small>
+                    <strong>07:00 PM</strong>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- PARVACHAN -->
+
+        <section class="ramni-temple-parvachan">
+
+            <div class="ramni-temple-section-head">
+                <span>04</span>
+                <div>
+                    <small>TUESDAY SPECIAL</small>
+                    <h2>Parvachan</h2>
+                </div>
+            </div>
+
+            <div class="ramni-temple-parvachan-box">
+
+                <div class="ramni-temple-parvachan-item">
+                    <div class="ramni-temple-parvachan-icon">
+                        <i class="fa-solid fa-sun"></i>
+                    </div>
+
+                    <div>
+                        <small>AFTERNOON</small>
+                        <strong>01:00 PM – 03:00 PM</strong>
+                        <span>Tuesday Parvachan</span>
+                    </div>
+                </div>
+
+                <div class="ramni-temple-parvachan-item">
+                    <div class="ramni-temple-parvachan-icon">
+                        <i class="fa-solid fa-moon"></i>
+                    </div>
+
+                    <div>
+                        <small>NIGHT</small>
+                        <strong>08:00 PM – 09:00 PM</strong>
+                        <span>Tuesday Parvachan</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- QUICK DETAILS -->
+
+        <section class="ramni-temple-quick">
+
+            <div class="ramni-temple-section-head">
+                <span>05</span>
+                <div>
+                    <small>TEMPLE DETAILS</small>
+                    <h2>At a Glance</h2>
+                </div>
+            </div>
+
+            <div class="ramni-temple-quick-list">
+
+                <div>
+                    <span>LOCATION</span>
+                    <strong>Vishnupur, Bihar</strong>
+                </div>
+
+                <div>
+                    <span>DARSHAN</span>
+                    <strong>05:00 AM – 09:00 PM</strong>
+                </div>
+
+                <div>
+                    <span>WORSHIP</span>
+                    <strong>Daily Puja &amp; Aarti</strong>
+                </div>
+
+                <div>
+                    <span>PARVACHAN</span>
+                    <strong>Every Tuesday</strong>
+                </div>
+
+                <div>
+                    <span>EVENTS</span>
+                    <strong>Religious Festivals &amp; Community Events</strong>
+                </div>
+
+                <div>
+                    <span>ESTABLISHED</span>
+                    <strong>20 January 2017</strong>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- RELATED WEBSITE: VISHNUPUR SMR -->
+
+        <section class="ramni-temple-related"
+                 aria-labelledby="vishnupur-smr-title">
+
+            <div class="ramni-temple-related-card">
+
+                <div class="ramni-temple-related-copy">
+
+                    <span class="ramni-temple-related-label">
+                        Explore the Local Community
+                    </span>
+
+                    <h2 id="vishnupur-smr-title">
+                        Vishnupur SMR — Vishnupur Village Portal
+                    </h2>
+
+                    <p>
+                        Ramni Deep Dham Ram-Janki Mandir and Vishnupur SMR
+                        are connected through their shared location and
+                        community. Visit Vishnupur SMR for information about
+                        the village, local culture, Mithila traditions,
+                        community updates, public services, and useful
+                        local resources.
+                    </p>
+
+                </div>
+
+                <a href="https://vishnupursmr.netlify.app/"
+                   class="ramni-temple-related-btn"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="Visit the Vishnupur SMR village website">
+
+                    <i class="fa-solid fa-arrow-up-right-from-square"
+                       aria-hidden="true"></i>
+
+                    Visit Vishnupur SMR
+                </a>
+
+            </div>
+        </section>
+
+        <!-- LOCATION -->
+
+        <section class="ramni-temple-location">
+
+            <div class="ramni-temple-location-content">
+
+                <div>
+
+                    <small>VISIT THE TEMPLE</small>
+
+                    <h2>Find Ramni Deep Dham</h2>
+
+                    <p>
+                        View the temple location on the map and get
+                        directions for your visit.
+                    </p>
+
+                </div>
+
+                <a href="/p/location.html"
+                   class="ramni-temple-location-btn">
+
+                    <i class="fa-solid fa-location-arrow"></i>
+                    Get Directions
+                </a>
+
+            </div>
+        </section>
+
+        <!-- DIGITAL CREDIT -->
+
+        <section class="ramni-temple-credit">
+
+            <p>
+                Digital platform created as a free community initiative.
+            </p>
+
+            <strong>
+                Built by
+                <a href="https://codersusheel.netlify.app"
+                   target="_blank"
+                   rel="noopener noreferrer">Codersusheel</a>
+            </strong>
+
+            <span>Web Developer · Haproven</span>
+
+            <small>
+                Ramni Deep Dham Digital Platform<br>
+                Created by Codersusheel · Version 1.0
+            </small>
+
+        </section>
+
+    </main>
+
+    <!-- EXISTING SCRIPTS -->
+
+    <script src="/assets/api/notifications.js"></script>
+    <script src="/assets/js/script.js"></script>
+    <script src="/script.js"></script>
+    <script src="/service.js"></script>
+
+</body>
+</html>

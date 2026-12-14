@@ -1,0 +1,779 @@
+/* =========================================
+   TEAMS PAGE
+========================================= */
+/* 
+main {
+    width: 100%;
+    max-width: 1100px;
+
+    margin: 0 auto;
+    padding: 30px 20px 60px;
+
+    box-sizing: border-box;
+} */
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.teams-header {
+    position: relative;
+
+    margin-bottom: 35px;
+    padding: 5px 20px;
+}
+
+.teams-header .page-label {
+    display: inline-block;
+
+    margin-bottom: 8px;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    /* color: #b7f5ff; */
+}
+
+.teams-header h1 {
+    margin: 0;
+
+    font-size: 34px;
+    line-height: 1.2;
+
+    /* color: #fff; */
+
+    /*
+       Creative double-color text
+    */
+    /* text-shadow:
+        2px 2px 0 #ff4edb,
+        -1px -1px 0 #52f5ff; */
+}
+
+.teams-header p {
+    max-width: 600px;
+
+    margin: 10px 0 0;
+
+    font-size: 14px;
+    line-height: 1.6;
+
+    /* color: rgba(255,255,255,0.75); */
+}
+
+
+/* =========================================
+   MAIN BLUE AREA
+========================================= */
+
+.teams-page {
+    position: relative;
+
+    overflow: hidden;
+
+    /* background:
+        linear-gradient(
+            135deg,
+            #2c7fb5 0%,
+            #2375ad 55%,
+            #277db4 100%
+        ); */
+
+    border-radius: 12px;
+
+    box-shadow:
+        0 15px 40px rgba(0, 0, 0, 0.15);
+
+    isolation: isolate;
+}
+
+
+/* =========================================
+   BACKGROUND GRID
+========================================= */
+
+.teams-page::before {
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    z-index: -1;
+
+    opacity: 0.12;
+
+    /* background-image:
+        linear-gradient(
+            rgba(255,255,255,0.25) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            90deg,
+            rgba(255,255,255,0.25) 1px,
+            transparent 1px
+        ); */
+
+    background-size: 18px 18px;
+
+    /* mask-image:
+        linear-gradient(
+            to bottom,
+            black,
+            transparent 75%
+        ); */
+}
+
+
+/* =========================================
+   DECORATIVE CIRCLES
+========================================= */
+
+.teams-page::after {
+    content: "";
+
+    position: absolute;
+
+    width: 80px;
+    height: 80px;
+
+    right: -25px;
+    bottom: -30px;
+
+    border-radius: 50%;
+
+    /* background: #48eaf1; */
+
+    box-shadow:
+        0 0 0 20px rgba(72, 234, 241, 0.08);
+
+    z-index: -1;
+}
+
+
+/* =========================================
+   TOOLBAR
+========================================= */
+
+.teams-toolbar {
+    display: flex;
+    align-items: center;
+
+    gap: 15px;
+
+    margin: 0 20px 30px;
+}
+
+
+/* =========================================
+   SEARCH
+========================================= */
+
+.teams-search {
+    position: relative;
+
+    flex: 1;
+
+    display: flex;
+    align-items: center;
+}
+
+.teams-search>i {
+    position: absolute;
+
+    left: 15px;
+
+    /* color: #aaa; */
+
+    pointer-events: none;
+}
+
+.teams-search input {
+    width: 100%;
+    height: 44px;
+
+    padding: 0 45px;
+
+    border: 1px solid rgba(255, 255, 255, 0.25);
+
+    border-radius: 8px;
+
+    outline: none;
+
+    /* background: rgba(255,255,255,0.12); */
+
+    /* color: #fff; */
+
+    font-size: 13px;
+
+    box-sizing: border-box;
+}
+
+.teams-search input::placeholder {
+    color: rgba(255, 255, 255, 0.65);
+}
+
+.teams-search input:focus {
+    border-color: rgba(255, 255, 255, 0.55);
+
+    background: rgba(255, 255, 255, 0.17);
+}
+
+
+/* =========================================
+   CLEAR
+========================================= */
+
+#clearTeamSearch {
+    position: absolute;
+
+    right: 7px;
+
+    width: 30px;
+    height: 30px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 0;
+    border-radius: 6px;
+
+    background: transparent;
+
+    /* color: #fff; */
+
+    cursor: pointer;
+
+    opacity: 0;
+    pointer-events: none;
+
+    transition: 0.2s ease;
+}
+
+#clearTeamSearch.show {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+#clearTeamSearch:hover {
+    background: rgba(255, 255, 255, 0.344);
+}
+
+
+/* =========================================
+   COUNT
+========================================= */
+
+.teams-count {
+    min-width: 105px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    padding: 0 12px;
+    border: 1px solid rgb(221 221 221);
+    border-radius: 8px;
+    background: rgb(255 255 255);
+    box-sizing: border-box;
+}
+
+.teams-count strong {
+    font-size: 17px;
+
+    /* color: #fff; */
+}
+
+.teams-count span {
+    font-size: 12px;
+
+    /* color: rgba(255,255,255,0.7); */
+}
+
+
+/* =========================================
+   TEAM GRID
+========================================= */
+
+.teams-grid {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    padding: 10px 20px 50px;
+    box-sizing: border-box;
+    flex-wrap: wrap;
+}
+
+
+/* =========================================
+   TEAM CARD
+========================================= */
+
+.team-cards {
+    position: relative;
+
+    width: 160px;
+    min-height: 290px;
+
+    padding: 0;
+
+    overflow: visible;
+
+    text-align: left;
+
+    border: 0;
+
+    background: transparent;
+
+    transition:
+        transform 0.25s ease;
+}
+
+
+/*
+   Angled card shape
+*/
+
+.team-cards::before {
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    z-index: 0;
+
+    background: #111;
+    /* 
+    clip-path: polygon(0 0,
+            100% 0,
+            100% 91%,
+            55% 100%,
+            0 91%); */
+
+    clip-path: polygon(0 0,
+            100% 0,
+            100% 85%,
+            0 100%);
+
+
+
+    transition:
+        transform 0.25s ease;
+}
+
+.team-cards:hover {
+    transform: translateY(-7px);
+}
+
+.team-cards:hover::before {
+    transform: translateY(-2px);
+}
+
+
+/* =========================================
+   PHOTO
+========================================= */
+
+.team-image {
+    position: relative;
+
+    z-index: 2;
+
+    width: 100%;
+    height: 135px;
+
+    margin: 0;
+
+    padding: 0;
+
+    overflow: hidden;
+
+    border: 0;
+
+    border-radius: 0;
+
+    background: #ddd;
+
+    clip-path: polygon(0 0,
+            100% 0,
+            100% 100%,
+            0 100%);
+}
+
+.team-image img {
+    width: 100%;
+    height: 100%;
+
+    display: block;
+
+    object-fit: cover;
+
+    object-position: center;
+
+    border-radius: 0;
+
+    transition:
+        transform 0.35s ease;
+}
+
+.team-cards:hover .team-image img {
+    transform: scale(1.06);
+}
+
+
+/* =========================================
+   CONTENT
+========================================= */
+
+.team-content {
+    position: relative;
+
+    z-index: 3;
+
+    padding: 10px 12px 30px;
+}
+
+
+/* =========================================
+   NAME
+========================================= */
+
+.team-content h2 {
+    margin: 0 0 4px;
+
+    font-size: 18px;
+    line-height: 1.3;
+
+    color: #fff;
+
+    white-space: nowrap;
+
+    overflow: hidden;
+
+    text-overflow: ellipsis;
+}
+
+
+/* =========================================
+   ROLE
+========================================= */
+
+.team-role {
+    margin-bottom: 6px;
+
+    font-size: 10px;
+    font-weight: 600;
+
+    color: #50f3e9;
+
+    white-space: nowrap;
+
+    overflow: hidden;
+
+    text-overflow: ellipsis;
+}
+
+
+/* =========================================
+   BIO
+========================================= */
+
+.team-content p {
+    height: 48px;
+
+    margin: 0;
+
+    font-size: 10px;
+    line-height: 1.45;
+
+    color: rgba(255, 255, 255, 0.892);
+
+    display: -webkit-box;
+
+    -webkit-box-orient: vertical;
+
+    -webkit-line-clamp: 4;
+
+    overflow: hidden;
+}
+
+
+/* =========================================
+   PROFILE LINK
+========================================= */
+
+.team-profile {
+    position: absolute;
+
+    left: 8px;
+    bottom: 12px;
+
+    width: 27px;
+    height: 27px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 0;
+
+    border: 0;
+
+    border-radius: 50%;
+
+    background: #f4f500;
+
+    color: #111;
+
+    font-size: 0;
+
+    text-decoration: none;
+
+    opacity: 0;
+
+    visibility: hidden;
+
+    transform:
+        translateY(7px) scale(0.85);
+
+    transition:
+        opacity 0.2s ease,
+        transform 0.2s ease,
+        visibility 0.2s ease;
+}
+
+
+/* Arrow */
+
+.team-profile i {
+    font-size: 12px;
+
+    color: #111;
+}
+
+
+/* =========================================
+   SHOW LINK ON HOVER
+========================================= */
+
+.team-cards:hover .team-profile {
+    opacity: 1;
+
+    visibility: visible;
+
+    pointer-events: auto;
+
+    transform:
+        translateY(0) scale(1);
+}
+
+
+/* =========================================
+   PROFILE HOVER
+========================================= */
+
+.team-profile:hover {
+    background: #fff;
+
+    transform:
+        translateY(0) scale(1.08);
+}
+
+
+/* =========================================
+   DECORATION ON CARDS
+========================================= */
+
+.team-cards:nth-child(1)::after,
+.team-cards:nth-child(2)::after,
+.team-cards:nth-child(3)::after {
+    content: "";
+
+    position: absolute;
+
+    right: -15px;
+    bottom: 20px;
+
+    width: 20px;
+    height: 35px;
+
+    opacity: 0.15;
+
+    background-image:
+        linear-gradient(90deg,
+            transparent 40%,
+            #fff 40%,
+            #fff 50%,
+            transparent 50%);
+
+    background-size: 7px 7px;
+
+    z-index: 5;
+
+    pointer-events: none;
+}
+
+
+/* =========================================
+   EMPTY
+========================================= */
+
+.teams-empty {
+    margin: 0 20px 30px;
+
+    padding: 45px 20px;
+
+    text-align: center;
+
+    border: 1px dashed rgba(255, 255, 255, 0.3);
+
+    border-radius: 12px;
+
+    background: rgba(0, 0, 0, 0.08);
+}
+
+.teams-empty i {
+    font-size: 28px;
+
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.teams-empty h2 {
+    margin: 12px 0 5px;
+
+    font-size: 18px;
+
+    color: #fff;
+}
+
+.teams-empty p {
+    margin: 0;
+
+    font-size: 13px;
+
+    color: rgba(255, 255, 255, 0.65);
+}
+
+
+/* =========================================
+   DECORATIVE TOP CIRCLE
+========================================= */
+
+.teams-header::after {
+    content: "";
+
+    position: absolute;
+
+    width: 58px;
+    height: 58px;
+
+    top: -35px;
+    right: 15%;
+
+    border-radius: 50%;
+
+    background: #f34ee2;
+
+    z-index: -1;
+}
+
+
+/* =========================================
+   MOBILE
+   SAME CARD SIZE / SAME DESIGN
+========================================= */
+
+@media (max-width: 700px) {
+/* 
+    main {
+        padding: 20px 1px 40px;
+    } */
+
+    .teams-header {
+        padding: 5px 12px;
+
+        margin-bottom: 25px;
+    }
+
+    .teams-header h1 {
+        font-size: 28px;
+    }
+
+    .teams-toolbar {
+        margin: 0 12px 25px;
+
+        flex-direction: column;
+
+        align-items: stretch;
+    }
+
+    .teams-count {
+        width: 100%;
+    }
+
+    .teams-grid {
+        grid-template-columns:
+            repeat(auto-fit, 220px);
+
+        justify-content: center;
+
+        gap: 25px;
+
+        padding:
+            5px 10px 35px;
+    }
+
+    /*
+       Mobile par bhi exact same card
+    */
+
+    /* .team-cards {
+        width: 220px;
+
+        min-height: 305px;
+    } */
+
+}
+
+
+/* =========================================
+   TOUCH DEVICES
+   LINK VISIBLE
+========================================= */
+
+@media (hover: none) {
+
+    .team-profile {
+        opacity: 1;
+
+        visibility: visible;
+
+        pointer-events: auto;
+
+        transform:
+            translateY(0) scale(1);
+    }
+
+}
+
+
+/* =========================================
+   VERY SMALL SCREEN
+========================================= */
+
+/* @media (max-width: 250px) {
+
+    .teams-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .team-cards {
+        width: 100%;
+    }
+
+} */

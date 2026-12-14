@@ -1,0 +1,619 @@
+<style>
+    @import url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css");
+
+
+    header {
+        width: 100%;
+        height: 60px;
+        flex-shrink: 0;
+        display: flex;
+        align-items: center;
+        padding: 0 16px;
+        box-sizing: border-box;
+        background: #fff;
+        border-bottom: 1px solid #e5e7eb;
+    }
+
+
+
+
+    .header {
+        width: 100%;
+        height: 64px;
+
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        padding: 0 16px;
+        box-sizing: border-box;
+    }
+
+
+
+
+    .header-name {
+        display: flex;
+        flex-direction: column;
+        line-height: 1.1;
+        align-items: flex-start;
+    }
+
+    .main-name {
+        font-size: 1rem;
+        font-weight: 700;
+    }
+
+    .sub-name {
+        font-size: 0.65rem;
+        font-weight: 500;
+        opacity: 0.75;
+        margin-top: 2px;
+    }
+
+
+
+    /* Logo + Name */
+    .header-brand {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+
+        text-decoration: none;
+        color: inherit;
+    }
+
+    .header-logo {
+        width: 36px;
+        height: 36px;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        border-radius: 10px;
+
+        font-size: 18px;
+        font-weight: 700;
+
+        /* background: #111; */
+        color: #fff;
+    }
+
+    /* .header-name {
+    font-size: 17px;
+    font-weight: 700;
+} */
+
+    /* Actions */
+    .header-actions {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+    /* Notification */
+    .header-notification {
+        position: relative;
+
+        width: 38px;
+        height: 38px;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        border: 0;
+        background: transparent;
+
+        font-size: 18px;
+        cursor: pointer;
+    }
+
+    .notification-dot {
+        position: absolute;
+
+        top: 8px;
+        right: 7px;
+
+        width: 6px;
+        height: 6px;
+
+        border-radius: 50%;
+        background: #ff3b30;
+    }
+
+    /* WhatsApp */
+    .whatsapp-join {
+        height: 38px;
+
+        display: flex;
+        align-items: center;
+        gap: 6px;
+
+        padding: 0 13px;
+
+        border-radius: 20px;
+
+        text-decoration: none;
+
+        background: #25D366;
+        color: #fff;
+
+        font-size: 14px;
+        font-weight: 600;
+    }
+
+    .whatsapp-join i {
+        font-size: 17px;
+    }
+
+
+
+
+
+
+
+    /* =============================================================
+           FOOTER
+============================================================ */
+
+
+
+    .bottom-nav {
+        width: 100%;
+        height: 100%;
+
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+
+        padding: 0 8px;
+        box-sizing: border-box;
+    }
+
+    .nav-item {
+        flex: 1;
+
+        height: 100%;
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+
+        gap: 4px;
+
+        text-decoration: none;
+
+        color: #888;
+
+        font-size: 11px;
+        font-weight: 500;
+
+        transition:
+            color 0.2s ease,
+            transform 0.2s ease;
+    }
+
+    .nav-item i {
+        font-size: 19px;
+
+        opacity: 0.65;
+
+        transition:
+            opacity 0.2s ease,
+            transform 0.2s ease;
+    }
+
+    /* Current Page */
+    .nav-item.active {
+        color: #111;
+        font-weight: 600;
+    }
+
+    .nav-item.active i {
+        opacity: 1;
+        transform: scale(1.08);
+    }
+
+    /* Current Page Text */
+    .nav-item.active span {
+        opacity: 1;
+    }
+
+    /* Click Effect */
+    .nav-item:active {
+        transform: scale(0.92);
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    /* HEADER SIDE *
+
+/* =========================
+   SIDEBAR
+========================= */
+
+
+
+
+
+    .her0-aside {
+        position: absolute;
+        height: 100vh;
+        width: 230px;
+        background-color: #c7c7c7fc;
+    }
+
+
+
+
+
+
+    .hero-close {
+        font-size: 43px;
+        background: transparent;
+        padding: 0px 5px 0 196px;
+    }
+
+
+
+
+
+    .her0-aside {
+        width: 230px;
+        height: 100vh;
+
+        transform: translateX(-100%);
+        opacity: 0;
+        visibility: hidden;
+
+        transition:
+            transform 0.3s ease,
+            opacity 0.3s ease,
+            visibility 0s linear 0.3s;
+    }
+
+    .her0-aside.open {
+        transform: translateX(0);
+        opacity: 1;
+        visibility: visible;
+
+        transition:
+            transform 0.3s ease,
+            opacity 0.3s ease,
+            visibility 0s linear 0s;
+
+
+        position: fixed;
+        z-index: 999;
+    }
+
+
+
+
+    html,
+    body {
+        overflow-x: hidden;
+    }
+
+
+
+
+
+
+    .side-contant {
+        padding: 20px 20px 400px;
+        color: #222;
+        overflow: auto;
+        height: 100vh;
+        scrollbar-width: none;
+    }
+
+    .side-contant h2 {
+        margin: 0 0 15px;
+        font-size: 22px;
+    }
+
+    .side-contant p {
+        margin: 0 0 12px;
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .village-info {
+        margin-top: 15px;
+    }
+
+    .village-info p {
+        margin: 8px 0;
+    }
+
+    .mission {
+        margin-top: 20px;
+    }
+
+
+
+
+
+    /* =========================
+   SIDEBAR
+========================= */
+
+
+
+
+
+
+
+    .info-box {
+        width: 300px;
+        background: #fff;
+        border: 1px solid #ddd;
+        border-radius: 10px;
+
+        position: fixed;
+        top: 60px;
+        left: 50%;
+
+        transform: translateX(-50%);
+        z-index: 9;
+    }
+
+
+
+
+    .info-item {
+        padding: 12px;
+        border-bottom: 1px solid #eee;
+    }
+
+    .info-item i {
+        margin-right: 6px;
+    }
+
+    .info-item strong {
+        font-size: 14px;
+    }
+
+    .liv-Notifications {
+        padding: 12px;
+    }
+
+    .liv-Notifications h2 {
+        margin: 0 0 5px;
+        font-size: 15px;
+    }
+
+    .liv-Notifications time {
+        font-size: 11px;
+        color: #777;
+    }
+
+    .liv-Notifications p {
+        margin: 8px 0 0;
+        font-size: 13px;
+        line-height: 1.5;
+    }
+
+
+    .header-notification {
+        position: relative;
+    }
+
+    .header {
+        position: relative;
+    }
+</style>
+
+
+<script src="/assets/js/hero.js"></script>
+<script src="/assets/js/pwa.js"></script>
+<script src="/assets/js/script.js"></script>
+
+
+<header>
+    <div class="header">
+
+        <div class="header-brand">
+
+
+            <a href="/" class="header-brand" id="heroOpenBtn">
+
+                <img class="header-logo" id="headerLogo" src="/assets/img/logo.png" alt="Ramni Deep Dham">
+
+
+            </a>
+            <button type="button" id="heroCloseBtn" style="border: navajowhite;background: transparent;">
+
+                <span class="header-name" id="headerName">
+                    <span class="main-name">Ramni Deep Dham</span>
+                    <span class="sub-name">Mandir</span>
+                </span>
+
+            </button>
+        </div>
+
+
+
+
+
+        <div class="header-actions">
+
+            <button class="header-notification" type="button" aria-label="Notifications">
+                <i class="fa-regular fa-bell"></i>
+                <span class="notification-dot"></span>
+            </button>
+
+            <a href="#" class="whatsapp-join" id="whatsappJoin" target="_blank" rel="noopener noreferrer">
+
+                <i class="fa-brands fa-whatsapp"></i>
+
+                <span>Join</span>
+
+            </a>
+
+        </div>
+
+    </div>
+</header>
+
+
+
+
+<article class="ex">
+
+    <aside class="her0-aside" id="hero-side">
+
+        <div class="side-contant">
+
+            <h2>Ramni Deep Dham</h2>
+
+            <p>
+                <strong>Ram Janaki Mandir</strong> is a Hindu temple
+                dedicated to Lord Rama and Mata Sita, located in
+                Sitamarhi, Bihar.
+            </p>
+
+
+            <!-- IMPORTANT LINKS -->
+            <div class="temple-links">
+
+                <a href="/p/about.html">
+                    <i class="fa-solid fa-circle-info"></i>
+                    About
+                </a>
+
+                <a href="/p/app-about.html">
+                    <i class="fa-solid fa-mobile-screen-button"></i>
+                    App
+                </a>
+
+                <a href="/p/location.html">
+                    <i class="fa-solid fa-location-dot"></i>
+                    Location
+                </a>
+
+                <a href="/p/reach.html">
+                    <i class="fa-solid fa-route"></i>
+                    Reach
+                </a>
+
+                <a href="/p/contact.html">
+                    <i class="fa-solid fa-envelope"></i>
+                    Contact
+                </a>
+
+                <button id="installAppBtn" type="button" hidden>
+                    <i class="fa-solid fa-download"></i>
+                    Install App
+                </button>
+
+            </div>
+
+
+            <!-- SOCIAL MEDIA -->
+            <div class="social-section">
+
+                <h3>
+                    <i class="fa-solid fa-share-nodes"></i>
+                    Social Media
+                </h3>
+
+                <div class="social-links">
+
+
+
+                    <a href="https://www.youtube.com/@ramnideepdhammandir/" target="_blank" rel="noopener noreferrer"
+                        aria-label="YouTube" title="YouTube">
+
+                        <i class="fa-brands fa-youtube"></i>
+
+                    </a>
+
+
+                    <a href="https://www.instagram.com/brajesh_ki_world" target="_blank" rel="noopener noreferrer"
+                        aria-label="Instagram" title="Instagram">
+
+                        <i class="fa-brands fa-instagram"></i>
+
+                    </a>
+
+
+                    <a href="https://www.facebook.com/profile.php?id=100066270015513&rdid" target="_blank"
+                        rel="noopener noreferrer" aria-label="Facebook" title="Facebook">
+
+                        <i class="fa-brands fa-facebook-f"></i>
+
+                    </a>
+
+
+
+
+
+
+
+
+                    <a href="https://x.com/BrajeshkiWorld" aria-label="X" title="X">
+
+                        <i class="fa-brands fa-x-twitter"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <br>
+            <hr>
+
+
+            <!-- CREDIT -->
+
+            <p class="powered-by">
+                Built by <strong>Codersusheel</strong>,
+                Founder of
+                <a href="https://haproven.netlify.app/" target="_blank" rel="noopener noreferrer">
+                    <strong>Haproven</strong>
+                </a>
+            </p>
+
+
+        </div>
+
+    </aside>
+
+
+
+    <div class="info-box">
+
+
+
+
+        <div class="liv-Notifications" id="notificationsList">
+
+            <!-- Notifications will load here -->
+
+        </div>
+
+    </div>
+
+
+
+</article>

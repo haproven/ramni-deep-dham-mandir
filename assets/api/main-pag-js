@@ -1,0 +1,373 @@
+document.addEventListener("DOMContentLoaded", () => {
+
+    const eventsList =
+        document.getElementById("eventsList");
+
+    if (!eventsList) return;
+
+
+    fetch("/assets/json/announcements.json")
+
+        .then(response => {
+
+            if (!response.ok) {
+                throw new Error(
+                    "announcements.json not found"
+                );
+            }
+
+            return response.json();
+
+        })
+
+        .then(announcements => {
+
+            if (!Array.isArray(announcements)) {
+                throw new Error(
+                    "Invalid announcements data"
+                );
+            }
+
+
+            /* =================================
+               SORT BY NEWEST DATE
+            ================================= */
+
+            announcements.sort((a, b) => {
+
+                return new Date(b.date) -
+                    new Date(a.date);
+
+            });
+
+
+            /* =================================
+               LATEST 3
+            ================================= */
+
+            const latestAnnouncements =
+                announcements.slice(0, 3);
+
+
+            /* =================================
+               NO DATA
+            ================================= */
+
+            if (!latestAnnouncements.length) {
+
+                eventsList.innerHTML = `
+                    <p class="no-events">
+                        No announcements available.
+                    </p>
+                `;
+
+                return;
+            }
+
+
+            /* =================================
+               CREATE CARDS
+            ================================= */
+
+            eventsList.innerHTML =
+                latestAnnouncements.map(item => {
+
+                    const date =
+                        new Date(item.date);
+
+
+                    const day =
+                        date.getDate();
+
+
+                    const month =
+                        date
+                            .toLocaleDateString(
+                                "en-IN",
+                                {
+                                    month: "short"
+                                }
+                            )
+                            .toUpperCase();
+
+
+                    return `
+
+                        <article class="event-card">
+
+                            <div class="event-date">
+
+                                <strong>
+                                    ${day}
+                                </strong>
+
+                                <span>
+                                    ${month}
+                                </span>
+
+                            </div>
+
+
+                            <div class="event-info">
+
+                                <span class="event-type">
+                                    ${item.type}
+                                </span>
+
+                                <h3>
+                                    ${item.title}
+                                </h3>
+
+                                <p>
+                                    ${item.description}
+                                </p>
+
+                            </div>
+
+                        </article>
+
+                    `;
+
+                }).join("");
+
+        })
+
+        .catch(error => {
+
+            console.error(
+                "Announcements Error:",
+                error
+            );
+
+            eventsList.innerHTML = `
+                <p class="no-events">
+                    Announcements could not be loaded.
+                </p>
+            `;
+
+        });
+
+});
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+document.addEventListener("DOMContentLoaded", () => {
+
+    const teamList =
+        document.getElementById("teamList");
+
+    if (!teamList) return;
+
+
+    fetch("/assets/json/teams.json")
+
+        .then(response => {
+
+            if (!response.ok) {
+                throw new Error("teams.json not found");
+            }
+
+            return response.json();
+
+        })
+
+        .then(teams => {
+
+            if (!Array.isArray(teams)) {
+                throw new Error("Invalid teams data");
+            }
+
+
+            /* =================================
+               SHOW ONLY TOP 5 MEMBERS
+            ================================= */
+
+            const topTeams = teams.slice(0, 5);
+
+
+            /* =================================
+               NO DATA
+            ================================= */
+
+            if (topTeams.length === 0) {
+
+                teamList.innerHTML = `
+                    <p class="no-team">
+                        No team members available.
+                    </p>
+                `;
+
+                return;
+            }
+
+
+            /* =================================
+               CREATE TOP 5 TEAM CARDS
+            ================================= */
+
+            teamList.innerHTML = topTeams
+                .map(member => {
+
+                    return `
+
+                        <article class="team-card">
+
+                            <img
+                                src="${member.image}"
+                                alt="${member.name || "Team Member"}"
+                                loading="lazy"
+                            >
+
+                            <div class="team-info">
+
+                                <h3>
+                                    ${member.name || "Team Member"}
+                                </h3>
+
+                                <span>
+                                    ${member.role || "Member"}
+                                </span>
+
+                            </div>
+
+                        </article>
+
+                    `;
+
+                })
+                .join("");
+
+        })
+
+        .catch(error => {
+
+            console.error(
+                "Teams Error:",
+                error
+            );
+
+            teamList.innerHTML = `
+                <p class="no-team">
+                    Team members could not be loaded.
+                </p>
+            `;
+
+        });
+
+});
+
+
+
+
+
+
+
+
+
+// ================================================================
+//       galleryList home page 6 image only
+// ================================================================
+
+
+
+document.addEventListener("DOMContentLoaded", () => {
+
+    const galleryList =
+        document.getElementById("galleryList");
+
+    if (!galleryList) return;
+
+
+    fetch("/assets/json/gallery.json")
+
+        .then(response => {
+
+            if (!response.ok) {
+                throw new Error("gallery.json not found");
+            }
+
+            return response.json();
+
+        })
+
+        .then(gallery => {
+
+            if (!Array.isArray(gallery)) {
+                throw new Error("Invalid gallery data");
+            }
+
+
+            /* ================================
+               RANDOM 6 GALLERY IMAGES
+            ================================= */
+
+            const randomGallery = [...gallery]
+                .sort(() => Math.random() - 0.5)
+                .slice(0, 6);
+
+
+            /* ================================
+               SHOW 6 RANDOM ITEMS
+            ================================= */
+
+            galleryList.innerHTML =
+                randomGallery.map(item => {
+
+                    return `
+
+                        <article class="gallery-card">
+
+                            <div class="gallery-image">
+
+                                <img
+                                    src="${item.image}"
+                                    alt="${item.alt || item.title || "Temple Gallery"}"
+                                    loading="lazy"
+                                >
+
+                                <h3>
+                                    ${item.title || ""}
+                                </h3>
+
+                            </div>
+
+                        </article>
+
+                    `;
+
+                }).join("");
+
+        })
+
+        .catch(error => {
+
+            console.error(
+                "Gallery Error:",
+                error
+            );
+
+            galleryList.innerHTML = `
+                <p class="gallery-error">
+                    Gallery could not be loaded.
+                </p>
+            `;
+
+        });
+
+});
+
+// /////////////////////////////////////////////////////////////////

@@ -1,0 +1,60 @@
+{
+    "social": {
+        "location": {
+            "enabled": true,
+            "url": "https://maps.app.goo.gl/m5g2LiqfKe2hCGa46"
+        },
+        "facebook": {
+            "enabled": true,
+            "url": "https://facebook.com/your-page"
+        },
+        "instagram": {
+            "enabled": true,
+            "url": "https://instagram.com/your-page"
+        },
+        "youtube": {
+            "enabled": true,
+            "url": "https://www.youtube.com/@ramnideepdhammandir"
+        },
+        "x": {
+            "enabled": true,
+            "url": "https://x.com/your-account"
+        }
+    },
+    "site": {
+        "name": "Ramni Deep Dham Mandir",
+        "logo": "https://ramnideepdham.netlify.app/assets/img/icon.png",
+        "alt": "Ramni Deep Dham Mandir",
+        "url": "/index.html"
+    },
+    "notifications": [
+        {
+            "id": 1,
+            "title": "Ramni Deep Dham Web App Development",
+            "date": "2026-08-18",
+            "description": "Ramni Deep Dham Web App ab live hai aur is par lagatar development aur improvement ka kaam jaari hai. Website ko aur behtar, useful aur user-friendly banane ke liye naye features aur updates add kiye ja rahe hain.",
+            "status": "ongoing"
+        },
+        {
+            "id": 2,
+            "title": "Temple Festival Celebration",
+            "date": "2026-05-10",
+            "description": "A special religious celebration will be organized at the temple. Devotees are invited to participate.",
+            "status": "upcoming"
+        }
+    ],
+    "whatsapp": [
+        {
+            "id": 1,
+            "date": "2026-08-10",
+            "url": "https://chat.whatsapp.com/GROUP-LINK-1",
+            "text": "Join"
+        },
+        {
+            "id": 2,
+            "date": "2026-08-14",
+            "url": "https://chat.whatsapp.com/C6t3hCRQ3ieChEWfqwY9MM",
+            "text": "Join"
+        }
+    ]
+}

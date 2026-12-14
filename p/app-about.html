@@ -1,0 +1,1004 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>About Ramni Deep Dham App </title>
+
+    <meta name="description"
+        content="Learn about the Ramni Deep Dham digital temple platform created by Codersusheel. Explore Ram-Janki Mandir information, announcements, events, gallery, location, digital seva, and the connected Vishnupur SMR community website in Sitamarhi, Bihar.">
+
+    <meta name="keywords"
+        content="Ramni Deep Dham, Ramni Deep Dham App, Ram-Janki Mandir, Vishnupur, Vishnupur SMR, Sitamarhi Bihar, Digital Temple Platform, Codersusheel, Haproven">
+
+    <meta name="author" content="Codersusheel">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#d97706">
+
+    <link rel="canonical" href="https://ramnideepdham.netlify.app/p/app-about">
+
+    <link rel="icon" type="image/png" href="/assets/img/ram-janki-mandir-icon.png">
+
+    <link rel="apple-touch-icon" href="/assets/img/ram-janki-mandir-icon.png">
+
+    <link rel="manifest" href="/manifest.json">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="About Ramni Deep Dham App | Codersusheel">
+    <meta property="og:description"
+        content="Discover the purpose, features, development, and community mission of the Ramni Deep Dham digital temple platform, with links to Vishnupur SMR.">
+    <meta property="og:url" content="https://ramnideepdham.netlify.app/p/app-about">
+    <meta property="og:image" content="https://ramnideepdham.netlify.app/assets/img/ram-janki-mandir-icon.png">
+    <meta name="twitter:card" content="summary">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="/assets/css/global.css">
+
+    <style>
+        .ramni-about-header {
+            width: 100%;
+            height: 64px;
+            background: #fff;
+            border-bottom: 1px solid #eee5dc;
+            position: relative;
+            z-index: 100;
+        }
+
+        .ramni-about-header-inner {
+            width: 100%;
+            max-width: 1100px;
+            height: 100%;
+            margin: auto;
+            padding: 0 18px;
+            box-sizing: border-box;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .ramni-about-back,
+        .ramni-about-header-space {
+            width: 40px;
+            height: 40px;
+            flex-shrink: 0;
+        }
+
+        .ramni-about-back {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            color: #4a382d;
+            text-decoration: none;
+            transition: background .2s ease;
+        }
+
+        .ramni-about-back:hover {
+            background: #fff5e8;
+        }
+
+        .ramni-about-heading {
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            white-space: nowrap;
+            color: #3f2a1d;
+        }
+
+        .ramni-about-heading i {
+            color: #b45309;
+        }
+
+        .ramni-about-heading span {
+            font-size: 16px;
+            font-weight: 700;
+        }
+
+        .ramni-app-about {
+            width: 100%;
+            min-height: calc(100vh - 64px);
+            padding: 60px 20px 75px;
+            box-sizing: border-box;
+            background: #fffaf0;
+        }
+
+        .ramni-app-about-wrap {
+            width: 100%;
+            max-width: 850px;
+            margin: 0 auto;
+        }
+
+        .ramni-app-about-hero {
+            margin-bottom: 38px;
+            text-align: center;
+        }
+
+        .ramni-app-about-label {
+            display: inline-block;
+            margin-bottom: 14px;
+            padding: 7px 14px;
+            border-radius: 30px;
+            background: #fff1dc;
+            color: #a65308;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .ramni-app-about-title {
+            margin: 0 0 18px;
+            color: #3f2a1d;
+            font-size: 38px;
+            line-height: 1.25;
+            font-weight: 750;
+        }
+
+        .ramni-app-about-desc {
+            max-width: 730px;
+            margin: 0 auto;
+            color: #665548;
+            font-size: 16px;
+            line-height: 1.8;
+        }
+
+        .ramni-app-about-desc a,
+        .ramni-app-about-section a:not(.ramni-app-haproven-button):not(.ramni-app-document-button):not(.ramni-app-related-button) {
+            color: #a65308;
+            font-weight: 700;
+            text-underline-offset: 3px;
+        }
+
+        .ramni-app-about-info {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 12px;
+            margin-bottom: 38px;
+        }
+
+        .ramni-app-about-card {
+            min-width: 0;
+            padding: 16px 13px;
+            display: flex;
+            align-items: center;
+            gap: 11px;
+            background: #fff;
+            border: 1px solid #eee4d8;
+            border-radius: 14px;
+        }
+
+        .ramni-app-about-card-icon {
+            width: 40px;
+            height: 40px;
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 11px;
+            background: #fff4e4;
+            color: #b45309;
+        }
+
+        .ramni-app-about-card-content {
+            min-width: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+
+        .ramni-app-about-card-content span {
+            color: #9a8878;
+            font-size: 11px;
+        }
+
+        .ramni-app-about-card-content strong {
+            color: #4a382d;
+            font-size: 14px;
+            font-weight: 650;
+            overflow-wrap: anywhere;
+        }
+
+        .ramni-app-about-section {
+            margin-top: 20px;
+            padding: 23px;
+            background: #fff;
+            border: 1px solid #eee4d8;
+            border-radius: 16px;
+        }
+
+        .ramni-app-about-section-title {
+            display: flex;
+            align-items: center;
+            gap: 11px;
+            margin-bottom: 13px;
+        }
+
+        .ramni-app-about-section-title>i {
+            width: 34px;
+            height: 34px;
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 10px;
+            background: #fff4e4;
+            color: #b45309;
+            font-size: 14px;
+        }
+
+        .ramni-app-about-section-title h2 {
+            margin: 0;
+            color: #3f2a1d;
+            font-size: 18px;
+            line-height: 1.4;
+        }
+
+        .ramni-app-about-section p {
+            margin: 0;
+            color: #766456;
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+        .ramni-app-about-section p+p {
+            margin-top: 12px;
+        }
+
+        .ramni-app-about-features {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 10px;
+        }
+
+        .ramni-app-about-feature {
+            min-width: 0;
+            padding: 12px;
+            display: flex;
+            align-items: center;
+            gap: 9px;
+            border: 1px solid #f0e7dc;
+            border-radius: 10px;
+            background: #fffaf3;
+            color: #665548;
+            font-size: 13px;
+        }
+
+        .ramni-app-about-feature i {
+            width: 18px;
+            flex-shrink: 0;
+            color: #b45309;
+            text-align: center;
+        }
+
+        .ramni-app-developer {
+            display: flex;
+            align-items: center;
+            gap: 13px;
+            margin-bottom: 16px;
+            padding: 15px;
+            border: 1px solid #f0e2d1;
+            border-radius: 12px;
+            background: #fffaf3;
+        }
+
+        .ramni-app-developer-icon {
+            width: 48px;
+            height: 48px;
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            background: #fff1dc;
+            color: #b45309;
+        }
+
+        .ramni-app-developer-content {
+            min-width: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+
+        .ramni-app-developer-content strong {
+            color: #3f2a1d;
+            font-size: 16px;
+        }
+
+        .ramni-app-developer-content span {
+            color: #8a7665;
+            font-size: 12px;
+        }
+
+        .ramni-app-haproven-button,
+        .ramni-app-document-button,
+        .ramni-app-related-button {
+            margin-top: 17px;
+            padding: 12px 15px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 9px;
+            border: 1px solid #ead9c5;
+            border-radius: 10px;
+            background: #fff8ef;
+            color: #a65308;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 700;
+            transition: background .2s ease;
+        }
+
+        .ramni-app-haproven-button:hover,
+        .ramni-app-document-button:hover,
+        .ramni-app-related-button:hover {
+            background: #fff1dc;
+        }
+
+        .ramni-app-document-button {
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        .ramni-app-document-button span {
+            flex: 1;
+            text-align: left;
+        }
+
+        .ramni-app-tech {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .ramni-app-tech span {
+            padding: 8px 11px;
+            border: 1px solid #f0e7dc;
+            border-radius: 8px;
+            background: #fff8ef;
+            color: #665548;
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+        /* CONNECTED COMMUNITY WEBSITE */
+
+        .ramni-app-related-card {
+            margin-top: 20px;
+            padding: 24px;
+            background: #fff;
+            border: 1px solid #ead9c5;
+            border-radius: 16px;
+        }
+
+        .ramni-app-related-label {
+            display: inline-block;
+            margin-bottom: 10px;
+            color: #a65308;
+            font-size: 10px;
+            font-weight: 800;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .ramni-app-related-card h2 {
+            margin: 0 0 11px;
+            color: #3f2a1d;
+            font-size: 22px;
+            line-height: 1.4;
+        }
+
+        .ramni-app-related-card p {
+            margin: 0;
+            color: #766456;
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+        .ramni-app-related-button {
+            background: #3f2a1d;
+            color: #fff;
+            border-color: #3f2a1d;
+        }
+
+        .ramni-app-related-button:hover {
+            background: #75411f;
+            color: #fff;
+        }
+
+        .ramni-app-about-last-update {
+            margin-top: 28px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 7px;
+            color: #9a8878;
+            font-size: 12px;
+        }
+
+        .ramni-app-about-last-update i {
+            color: #b45309;
+        }
+
+        .ramni-app-about-footer {
+            margin-top: 24px;
+            padding: 22px 10px 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 9px;
+            text-align: center;
+        }
+
+        .ramni-app-about-footer>i {
+            color: #b45309;
+            font-size: 18px;
+        }
+
+        .ramni-app-about-footer p {
+            max-width: 600px;
+            margin: 0;
+            color: #8a7665;
+            font-size: 13px;
+            line-height: 1.7;
+        }
+
+        .ramni-app-about-footer strong {
+            color: #49382e;
+        }
+
+        .ramni-app-about-footer a {
+            color: #a65308;
+            font-weight: 700;
+            text-decoration: none;
+        }
+
+        @media (max-width: 600px) {
+            .ramni-about-header {
+                height: 60px;
+            }
+
+            .ramni-about-header-inner {
+                padding: 0 14px;
+            }
+
+            .ramni-about-back,
+            .ramni-about-header-space {
+                width: 38px;
+                height: 38px;
+            }
+
+            .ramni-about-heading {
+                gap: 7px;
+            }
+
+            .ramni-about-heading span {
+                font-size: 15px;
+            }
+
+            .ramni-app-about {
+                min-height: calc(100vh - 60px);
+                padding: 43px 16px 55px;
+            }
+
+            .ramni-app-about-title {
+                font-size: 29px;
+            }
+
+            .ramni-app-about-desc {
+                font-size: 15px;
+                line-height: 1.75;
+            }
+
+            .ramni-app-about-info {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 9px;
+                margin-bottom: 28px;
+            }
+
+            .ramni-app-about-card {
+                padding: 12px 10px;
+                gap: 9px;
+            }
+
+            .ramni-app-about-card-icon {
+                width: 34px;
+                height: 34px;
+            }
+
+            .ramni-app-about-card-content strong {
+                font-size: 12px;
+            }
+
+            .ramni-app-about-section {
+                margin-top: 15px;
+                padding: 18px;
+            }
+
+            .ramni-app-about-section-title h2 {
+                font-size: 16px;
+            }
+
+            .ramni-app-about-features {
+                gap: 8px;
+            }
+
+            .ramni-app-about-feature {
+                padding: 10px;
+                font-size: 12px;
+            }
+
+            .ramni-app-related-card {
+                margin-top: 15px;
+                padding: 19px;
+            }
+
+            .ramni-app-related-card h2 {
+                font-size: 20px;
+            }
+        }
+
+        @media (max-width: 380px) {
+            .ramni-app-about-title {
+                font-size: 26px;
+            }
+
+            .ramni-about-heading span {
+                font-size: 14px;
+            }
+
+            .ramni-app-about-info {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="ramni-about-header">
+        <div class="ramni-about-header-inner">
+
+            <a href="/" class="ramni-about-back" aria-label="Go to home page">
+                <i class="fa-solid fa-arrow-left"></i>
+            </a>
+
+            <div class="ramni-about-heading">
+                <i class="fa-solid fa-circle-info"></i>
+                <span>About App</span>
+            </div>
+
+            <div class="ramni-about-header-space"></div>
+        </div>
+    </header>
+
+    <main>
+        <section class="ramni-app-about">
+            <div class="ramni-app-about-wrap">
+
+                <!-- INTRODUCTION -->
+
+                <div class="ramni-app-about-hero">
+                    <span class="ramni-app-about-label">
+                        About This Digital Platform
+                    </span>
+
+                    <h1 class="ramni-app-about-title">
+                        Ramni Deep Dham
+                    </h1>
+
+                    <p class="ramni-app-about-desc">
+                        Ramni Deep Dham is a dedicated digital platform
+                        for Ram-Janki Mandir, created to make temple
+                        information, announcements, events, gallery
+                        updates, and location details easier to access
+                        online. Developed by
+                        <strong>Codersusheel</strong>, the platform aims
+                        to support devotees, visitors, and the local
+                        community through accessible digital information.
+                        Explore the connected
+                        <a href="https://vishnupursmr.netlify.app/" target="_blank" rel="noopener noreferrer">Vishnupur
+                            SMR village website</a>
+                        to discover more about the surrounding community.
+                    </p>
+                </div>
+
+                <!-- APP INFORMATION -->
+
+                <div class="ramni-app-about-info">
+
+                    <div class="ramni-app-about-card">
+                        <div class="ramni-app-about-card-icon">
+                            <i class="fa-solid fa-code-branch"></i>
+                        </div>
+                        <div class="ramni-app-about-card-content">
+                            <span>Version</span>
+                            <strong>1.0.0</strong>
+                        </div>
+                    </div>
+
+                    <div class="ramni-app-about-card">
+                        <div class="ramni-app-about-card-icon">
+                            <i class="fa-solid fa-calendar-days"></i>
+                        </div>
+                        <div class="ramni-app-about-card-content">
+                            <span>Created</span>
+                            <strong>2026</strong>
+                        </div>
+                    </div>
+
+                    <div class="ramni-app-about-card">
+                        <div class="ramni-app-about-card-icon">
+                            <i class="fa-solid fa-globe"></i>
+                        </div>
+                        <div class="ramni-app-about-card-content">
+                            <span>Platform</span>
+                            <strong>Web Application</strong>
+                        </div>
+                    </div>
+
+                    <div class="ramni-app-about-card">
+                        <div class="ramni-app-about-card-icon">
+                            <i class="fa-solid fa-indian-rupee-sign"></i>
+                        </div>
+                        <div class="ramni-app-about-card-content">
+                            <span>Access</span>
+                            <strong>Free</strong>
+                        </div>
+                    </div>
+
+                    <div class="ramni-app-about-card">
+                        <div class="ramni-app-about-card-icon">
+                            <i class="fa-solid fa-circle-check"></i>
+                        </div>
+                        <div class="ramni-app-about-card-content">
+                            <span>Status</span>
+                            <strong>Active</strong>
+                        </div>
+                    </div>
+
+                    <div class="ramni-app-about-card">
+                        <div class="ramni-app-about-card-icon">
+                            <i class="fa-solid fa-heart"></i>
+                        </div>
+                        <div class="ramni-app-about-card-content">
+                            <span>Initiative</span>
+                            <strong>Digital Seva</strong>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- ABOUT THE WEB APP -->
+
+                <section class="ramni-app-about-section">
+                    <div class="ramni-app-about-section-title">
+                        <i class="fa-solid fa-mobile-screen-button"></i>
+                        <h2>About the Web App</h2>
+                    </div>
+
+                    <p>
+                        Ramni Deep Dham brings essential temple-related
+                        information together in one digital destination.
+                        Visitors can explore available temple details,
+                        read announcements, discover events, view gallery
+                        updates, and access location information from
+                        mobile phones, tablets, and desktop devices.
+                    </p>
+                </section>
+
+                <!-- PURPOSE -->
+
+                <section class="ramni-app-about-section">
+                    <div class="ramni-app-about-section-title">
+                        <i class="fa-solid fa-bullseye"></i>
+                        <h2>Why This App Was Created</h2>
+                    </div>
+
+                    <p>
+                        The purpose of this platform is to improve access
+                        to useful temple information and create a simple
+                        online point of reference for devotees and
+                        visitors. By bringing available updates, events,
+                        gallery information, and location details
+                        together, the platform helps people find relevant
+                        information more conveniently.
+                    </p>
+                </section>
+
+                <!-- FEATURES -->
+
+                <section class="ramni-app-about-section">
+                    <div class="ramni-app-about-section-title">
+                        <i class="fa-solid fa-layer-group"></i>
+                        <h2>Features of the Digital Platform</h2>
+                    </div>
+
+                    <div class="ramni-app-about-features">
+
+                        <div class="ramni-app-about-feature">
+                            <i class="fa-solid fa-place-of-worship"></i>
+                            <span>Temple Information</span>
+                        </div>
+
+                        <div class="ramni-app-about-feature">
+                            <i class="fa-solid fa-bullhorn"></i>
+                            <span>Announcements</span>
+                        </div>
+
+                        <div class="ramni-app-about-feature">
+                            <i class="fa-solid fa-calendar-days"></i>
+                            <span>Events Information</span>
+                        </div>
+
+                        <div class="ramni-app-about-feature">
+                            <i class="fa-solid fa-images"></i>
+                            <span>Temple Gallery</span>
+                        </div>
+
+                        <div class="ramni-app-about-feature">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span>Temple Location</span>
+                        </div>
+
+                        <div class="ramni-app-about-feature">
+                            <i class="fa-solid fa-bell"></i>
+                            <span>Important Updates</span>
+                        </div>
+
+                    </div>
+                </section>
+
+                <!-- TEMPLE COMMUNITY -->
+
+                <section class="ramni-app-about-section">
+                    <div class="ramni-app-about-section-title">
+                        <i class="fa-solid fa-people-group"></i>
+                        <h2>Temple Seva Samiti &amp; Community</h2>
+                    </div>
+
+                    <p>
+                        This platform is intended to support the Ram-Janki
+                        Mandir community by making useful information
+                        available online. Temple-related announcements,
+                        activities, and other details can help devotees
+                        and visitors stay informed. Any official
+                        announcements, permissions, or management
+                        responsibilities remain subject to confirmation
+                        by the relevant temple representatives.
+                    </p>
+                </section>
+
+                <!-- FREE INITIATIVE -->
+
+                <section class="ramni-app-about-section">
+                    <div class="ramni-app-about-section-title">
+                        <i class="fa-solid fa-hand-holding-heart"></i>
+                        <h2>Free Community Digital Initiative</h2>
+                    </div>
+
+                    <p>
+                        The platform is presented as a free digital seva
+                        initiative. Users can access the website without
+                        a platform access fee. Its purpose is to make
+                        temple-related information easier to discover
+                        while using technology to serve the community.
+                    </p>
+                </section>
+
+                <!-- DEVELOPER -->
+
+                <section class="ramni-app-about-section">
+                    <div class="ramni-app-about-section-title">
+                        <i class="fa-solid fa-code"></i>
+                        <h2>Built &amp; Developed By</h2>
+                    </div>
+
+                    <div class="ramni-app-developer">
+                        <div class="ramni-app-developer-icon">
+                            <i class="fa-solid fa-laptop-code"></i>
+                        </div>
+
+                        <div class="ramni-app-developer-content">
+                            <strong>Codersusheel</strong>
+                            <span>Susheel Kumar Prajapati · Full Stack Software Engineer</span>
+                            <span>Founder of Haproven</span>
+                        </div>
+                    </div>
+
+                    <p>
+                        Ramni Deep Dham was developed by
+                        <strong>Codersusheel</strong> as a digital
+                        initiative focused on improving the online
+                        accessibility of temple information. The project
+                        reflects the use of web development and digital
+                        tools to create practical resources for local
+                        communities.
+                    </p>
+
+                    <a href="https://codersusheel.netlify.app/" target="_blank" rel="noopener noreferrer"
+                        class="ramni-app-haproven-button">
+                        <i class="fa-solid fa-user"></i>
+                        <span>Explore Codersusheel</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+
+                    <a href="https://haproven.netlify.app/" target="_blank" rel="noopener noreferrer"
+                        class="ramni-app-haproven-button">
+                        <i class="fa-solid fa-layer-group"></i>
+                        <span>Explore Haproven</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                </section>
+
+                <!-- MANAGEMENT -->
+
+                <section class="ramni-app-about-section">
+                    <div class="ramni-app-about-section-title">
+                        <i class="fa-solid fa-users-gear"></i>
+                        <h2>Management &amp; Maintenance</h2>
+                    </div>
+
+                    <p>
+                        Technical maintenance, improvements, and future
+                        updates may be carried out by the developer or
+                        relevant project team. Any coordination with the
+                        Temple Seva Samiti depends on the arrangements
+                        made with the concerned representatives.
+                    </p>
+                </section>
+
+                <!-- DOCUMENTATION -->
+
+                <section class="ramni-app-about-section">
+                    <div class="ramni-app-about-section-title">
+                        <i class="fa-solid fa-file-signature"></i>
+                        <h2>Official Project Documentation</h2>
+                    </div>
+
+                    <p>
+                        Project documentation can provide further
+                        information about the platform's purpose,
+                        development, and management. Refer to the
+                        document below for the available project details.
+                    </p>
+
+                    <a href="/assets/img/docs/ramni-deep-dham-official-project-document.docx.pdf" target="_blank"
+                        rel="noopener noreferrer" class="ramni-app-document-button">
+                        <i class="fa-solid fa-file-pdf"></i>
+                        <span>View Official Project Document (PDF)</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                </section>
+
+                <!-- TECHNOLOGY -->
+
+                <section class="ramni-app-about-section">
+                    <div class="ramni-app-about-section-title">
+                        <i class="fa-solid fa-laptop-code"></i>
+                        <h2>Technology &amp; Accessibility</h2>
+                    </div>
+
+                    <p>
+                        The platform uses web technologies to provide
+                        a responsive interface that can adapt to
+                        different screen sizes. Its design focuses on
+                        readability, simple navigation, and convenient
+                        access to available information.
+                    </p>
+
+                    <div class="ramni-app-tech" style="margin-top: 15px;">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                        <span>Responsive Design</span>
+                        <span>Web Platform</span>
+                    </div>
+                </section>
+
+                <!-- RELATED WEBSITE -->
+
+                <section class="ramni-app-related-card" aria-labelledby="ramni-related-title">
+
+                    <span class="ramni-app-related-label">
+                        Connected Local Community Website
+                    </span>
+
+                    <h2 id="ramni-related-title">
+                        Vishnupur SMR — Vishnupur Village Portal
+                    </h2>
+
+                    <p>
+                        Ramni Deep Dham and Vishnupur SMR are separate
+                        digital webpages connected through their shared
+                        local area. While Ramni Deep Dham focuses on
+                        Ram-Janki Mandir and temple-related information,
+                        Vishnupur SMR provides a separate online presence
+                        for Vishnupur village and its community.
+                        Together, these websites help visitors explore
+                        both temple information and local community
+                        resources in the Vishnupur, Sitamarhi, Bihar area.
+                    </p>
+
+                    <a href="https://vishnupursmr.netlify.app/" target="_blank" rel="noopener noreferrer"
+                        class="ramni-app-related-button">
+                        <i class="fa-solid fa-globe"></i>
+                        <span>Visit Vishnupur SMR</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+
+                </section>
+
+                <!-- PROJECT INFORMATION -->
+
+                <section class="ramni-app-about-section">
+                    <div class="ramni-app-about-section-title">
+                        <i class="fa-solid fa-circle-info"></i>
+                        <h2>Project Information</h2>
+                    </div>
+
+                    <p>
+                        Ramni Deep Dham is a community-focused digital
+                        project intended to provide an online information
+                        platform for Ram-Janki Mandir. The project
+                        emphasizes accessible information, responsive
+                        design, and the practical use of technology for
+                        local community needs.
+                    </p>
+
+                    <p>
+                        The connected Vishnupur SMR website is a separate
+                        community resource. Each website has its own
+                        purpose, and the links between them help visitors
+                        discover relevant local information.
+                    </p>
+                </section>
+
+                <!-- LAST UPDATED -->
+
+                <div class="ramni-app-about-last-update">
+                    <i class="fa-solid fa-clock-rotate-left"></i>
+                    <span>Project information · Version 1.0.0</span>
+                </div>
+
+                <!-- FOOTER -->
+
+                <div class="ramni-app-about-footer">
+                    <i class="fa-solid fa-heart"></i>
+
+                    <p>
+                        Built with technology for faith, information,
+                        devotion, and community.
+                    </p>
+
+                    <p>
+                        Developed by
+                        <strong>
+                            <a href="https://codersusheel.netlify.app/" target="_blank"
+                                rel="noopener noreferrer">Codersusheel</a>
+                        </strong>
+                        · Founder of
+                        <strong>
+                            <a href="https://haproven.netlify.app/" target="_blank"
+                                rel="noopener noreferrer">Haproven</a>
+                        </strong>
+                    </p>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <script src="/assets/api/notifications.js"></script>
+    <script src="/assets/js/script.js"></script>
+    <script src="/service.js"></script>
+
+</body>
+
+</html>
